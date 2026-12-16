@@ -815,7 +815,7 @@
 - [jonnysmillie/astro-theme-switcher](https://github.com/jonnysmillie/astro-theme-switcher) - A production-ready, token-based themeable design system for Astro. Build beautiful websites with runtime theme switching, semantic design tokens, and a comprehensive component library.
 - [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
 - [ShipSecAI/studio](https://github.com/ShipSecAI/studio) - Workflow automation for Security Teams
-- [openai/codex](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) - Coding agent that runs in your terminal
 - [matank001/Moxy](https://github.com/matank001/Moxy) - Moxy is an open-source DAST tool designed for modern web application security testing. It provides an easy-to-use interface with agentic capabilities to assist and automate pentesting workflows.
 - [zoom/task-manager-sample](https://github.com/zoom/task-manager-sample) - A showcase of the Zoom Developer Ecosystem and our Unified Build Flow
 - [metalefty/xrdp-logo](https://github.com/metalefty/xrdp-logo) - 
